@@ -1,0 +1,4 @@
+# BEGIN dpetl lfs (managed by dpetl, do not edit)
+data/fact_dados_siafi_execucao.csv.gz filter=lfs diff=lfs merge=lfs -text
+data/linktable.csv.gz filter=lfs diff=lfs merge=lfs -text
+# END dpetl lfs

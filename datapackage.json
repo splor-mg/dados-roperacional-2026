@@ -1,0 +1,917 @@
+{
+  "name": "dados_roperacional",
+  "title": "Relatório Operacional",
+  "resources": [
+    {
+      "name": "fact_dados_aux_contratos_aux_contratos",
+      "type": "table",
+      "path": "data/fact_dados_aux_contratos_aux_contratos.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:29bf6dc8c2ecfea73d4196bab796d20a28b02303cccafcee86b823be3bdb5e9a",
+      "bytes": 481374,
+      "fields": 3,
+      "rows": 6458,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_aux_contratos_aux_contratos",
+            "type": "string"
+          },
+          {
+            "name": "vlr_total_homologado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_total_atualizado",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siad_execucao_siad",
+      "type": "table",
+      "path": "data/fact_dados_siad_execucao_siad.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:adfae3e28c0ec7d1b4c46a2960f9313157a8eecf95482a9400789c51bb7dec2e",
+      "bytes": 191237,
+      "fields": 3,
+      "rows": 4817,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siad_execucao_siad",
+            "type": "string"
+          },
+          {
+            "name": "vlr_empenhado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_liquidado",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_alteracoes_orcamentarias",
+      "type": "table",
+      "path": "data/fact_dados_siafi_alteracoes_orcamentarias.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:fe37ae6f20fc7857e216eef93dcd95ea5d8b417fde47f8cce766862f38fa95f8",
+      "bytes": 370660,
+      "fields": 5,
+      "rows": 8169,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_alteracoes_orcamentarias",
+            "type": "string"
+          },
+          {
+            "name": "vlr_suplementacao",
+            "type": "number"
+          },
+          {
+            "name": "vlr_anulacao",
+            "type": "number"
+          },
+          {
+            "name": "vlr_credito_inicial",
+            "type": "number"
+          },
+          {
+            "name": "vlr_credito_autorizado",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_cota",
+      "type": "table",
+      "path": "data/fact_dados_siafi_cota.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:70b24e245262e3bcb26bbc8c0330f71df19a3e9dc17a30b23467dbeb1ceb3ad6",
+      "bytes": 907708,
+      "fields": 5,
+      "rows": 37619,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_cota",
+            "type": "string"
+          },
+          {
+            "name": "vlr_cota_aprovada",
+            "type": "number"
+          },
+          {
+            "name": "vlr_cota_cancelada",
+            "type": "number"
+          },
+          {
+            "name": "vlr_cota_anulada",
+            "type": "number"
+          },
+          {
+            "name": "vlr_cota_aprovada_liquida",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_credito",
+      "type": "table",
+      "path": "data/fact_dados_siafi_credito.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "cp1252",
+      "hash": "sha256:73ab211ee14783704885cb158a9c4469677f14c046fe3ee4ef3e57e81df49d2f",
+      "bytes": 175887,
+      "fields": 4,
+      "rows": 3364,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_credito",
+            "type": "string"
+          },
+          {
+            "name": "vlr_credito_inicial",
+            "type": "number"
+          },
+          {
+            "name": "vlr_credito_autorizado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_cota_descentralizada",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_execucao",
+      "type": "table",
+      "path": "data/fact_dados_siafi_execucao.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:727db5d58adbb1ea37393eac61862f8f00841f47175e32d13e87490cbb37ce57",
+      "bytes": 83400446,
+      "fields": 6,
+      "rows": 1065616,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_execucao",
+            "type": "string"
+          },
+          {
+            "name": "vlr_empenhado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_liquidado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_liquidado_retido",
+            "type": "number"
+          },
+          {
+            "name": "vlr_pago_orcamentario",
+            "type": "number"
+          },
+          {
+            "name": "vlr_pago_financeiro",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_execucao_alem_credito",
+      "type": "table",
+      "path": "data/fact_dados_siafi_execucao_alem_credito.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:0e4d636ae78f2ed45cd58bbe34191b2c4636845d62e4e254e751461cd24875e2",
+      "bytes": 10778,
+      "fields": 4,
+      "rows": 423,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_execucao_alem_credito",
+            "type": "string"
+          },
+          {
+            "name": "vlr_alem_credito",
+            "type": "number"
+          },
+          {
+            "name": "vlr_regularizado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_anulado",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_receita",
+      "type": "table",
+      "path": "data/fact_dados_siafi_receita.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:0a5334d981e9f5d995ee3df71db909d62e7ad51d8cb60bb631473981b82fba94",
+      "bytes": 337544,
+      "fields": 6,
+      "rows": 9180,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_receita",
+            "type": "string"
+          },
+          {
+            "name": "vlr_previsto_inicial",
+            "type": "number"
+          },
+          {
+            "name": "vlr_previsto_adicional",
+            "type": "number"
+          },
+          {
+            "name": "vlr_previsto_atualizado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_contabilizado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_efetivado_ajustado",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_restos_pagar",
+      "type": "table",
+      "path": "data/fact_dados_siafi_restos_pagar.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:24e1828b405d413ed9befc49281bab66ae8bab6385dbe7dfc72c4108a3510214",
+      "bytes": 12591437,
+      "fields": 20,
+      "rows": 222526,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_restos_pagar",
+            "type": "string"
+          },
+          {
+            "name": "vlr_inscrito_rpnp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_cancelado_rpnp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_restabelecido_rpnp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_despesa_liquidada_rpnp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_despesa_liquidada_pagar",
+            "type": "number"
+          },
+          {
+            "name": "vlr_saldo_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_saldo_rpnp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_inscrito_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_cancelado_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_desconto_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_restabelecido_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_pago_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_anulacao_pagamento_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_retencao_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_anulacao_retencao_rpp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_anulacao_pago_antecipado",
+            "type": "number"
+          },
+          {
+            "name": "vlr_pago_antecipado_exercicio",
+            "type": "number"
+          },
+          {
+            "name": "vlr_pago_rpnp",
+            "type": "number"
+          },
+          {
+            "name": "vlr_retencao_rpnp",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fact_dados_siafi_restos_pagar_folha",
+      "type": "table",
+      "path": "data/fact_dados_siafi_restos_pagar_folha.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:9c6b0493c8493b77f5b10a160188e89c974c0c8909c316c696638dff2175537c",
+      "bytes": 15513,
+      "fields": 5,
+      "rows": 804,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_restos_pagar_folha",
+            "type": "string"
+          },
+          {
+            "name": "vlr_inscrito_folha",
+            "type": "number"
+          },
+          {
+            "name": "vlr_anulado_folha",
+            "type": "number"
+          },
+          {
+            "name": "vlr_pago_folha",
+            "type": "number"
+          },
+          {
+            "name": "vlr_despesa_liquidada_pagar_folha",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "linktable",
+      "type": "table",
+      "path": "data/linktable.csv.gz",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "compression": "gz",
+      "encoding": "utf-8",
+      "hash": "sha256:d9a5d2f2dd9d74d7dc0392a6739c8eb9a4c9262b591e66b76bee9836e813a05d",
+      "bytes": 287545183,
+      "fields": 103,
+      "rows": 1358976,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "key_dados_siafi_restos_pagar_folha",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siafi_restos_pagar",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siafi_receita",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siafi_execucao_alem_credito",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siafi_execucao",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siafi_credito",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siafi_cota",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siafi_alteracoes_orcamentarias",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_siad_execucao_siad",
+            "type": "string"
+          },
+          {
+            "name": "key_dados_aux_contratos_aux_contratos",
+            "type": "string"
+          },
+          {
+            "name": "ano_processo",
+            "type": "integer"
+          },
+          {
+            "name": "uo_cod",
+            "type": "integer"
+          },
+          {
+            "name": "num_contrato_saida",
+            "type": "integer"
+          },
+          {
+            "name": "objeto_contrato",
+            "type": "string"
+          },
+          {
+            "name": "situcao_contrato",
+            "type": "any"
+          },
+          {
+            "name": "tipo_contrato_desc",
+            "type": "any"
+          },
+          {
+            "name": "data_inicio_vigencia",
+            "type": "any"
+          },
+          {
+            "name": "data_termino_vigencia",
+            "type": "any"
+          },
+          {
+            "name": "num_processo_compra",
+            "type": "string"
+          },
+          {
+            "name": "objeto_processo_compra",
+            "type": "string"
+          },
+          {
+            "name": "ano_empenho",
+            "type": "any"
+          },
+          {
+            "name": "acao_cod",
+            "type": "any"
+          },
+          {
+            "name": "grupo_cod",
+            "type": "any"
+          },
+          {
+            "name": "iag_cod",
+            "type": "any"
+          },
+          {
+            "name": "fonte_cod",
+            "type": "any"
+          },
+          {
+            "name": "ipu_cod",
+            "type": "any"
+          },
+          {
+            "name": "elemento_item_cod",
+            "type": "any"
+          },
+          {
+            "name": "tipo_material_servico",
+            "type": "any"
+          },
+          {
+            "name": "item_material_servico_cod",
+            "type": "any"
+          },
+          {
+            "name": "item_material_servico_desc",
+            "type": "any"
+          },
+          {
+            "name": "quantidade_empenhada",
+            "type": "any"
+          },
+          {
+            "name": "quantidade_liquidada",
+            "type": "any"
+          },
+          {
+            "name": "num_contrato",
+            "type": "any"
+          },
+          {
+            "name": "indicador_execucao_continuada",
+            "type": "any"
+          },
+          {
+            "name": "cod_item_formatado",
+            "type": "any"
+          },
+          {
+            "name": "cnpj_cpf_formatado",
+            "type": "any"
+          },
+          {
+            "name": "material_servico_desc",
+            "type": "any"
+          },
+          {
+            "name": "material_servico_cod",
+            "type": "any"
+          },
+          {
+            "name": "ano",
+            "type": "any"
+          },
+          {
+            "name": "mes_cod",
+            "type": "any"
+          },
+          {
+            "name": "data_publicacao",
+            "type": "any"
+          },
+          {
+            "name": "data_registro",
+            "type": "any"
+          },
+          {
+            "name": "decreto_num",
+            "type": "any"
+          },
+          {
+            "name": "lei_aprovacao",
+            "type": "any"
+          },
+          {
+            "name": "poder_cod",
+            "type": "any"
+          },
+          {
+            "name": "uo_sigla",
+            "type": "any"
+          },
+          {
+            "name": "uo_nome",
+            "type": "any"
+          },
+          {
+            "name": "funcao_cod",
+            "type": "any"
+          },
+          {
+            "name": "funcao_desc",
+            "type": "any"
+          },
+          {
+            "name": "programa_cod",
+            "type": "any"
+          },
+          {
+            "name": "programa_desc",
+            "type": "any"
+          },
+          {
+            "name": "acao_desc",
+            "type": "any"
+          },
+          {
+            "name": "grupo_desc",
+            "type": "any"
+          },
+          {
+            "name": "modalidade_cod",
+            "type": "any"
+          },
+          {
+            "name": "modalidade_desc",
+            "type": "any"
+          },
+          {
+            "name": "iag_desc",
+            "type": "any"
+          },
+          {
+            "name": "fonte_desc",
+            "type": "any"
+          },
+          {
+            "name": "ipu_desc",
+            "type": "any"
+          },
+          {
+            "name": "origem_credito_cod",
+            "type": "any"
+          },
+          {
+            "name": "origem_credito_desc",
+            "type": "any"
+          },
+          {
+            "name": "asps",
+            "type": "any"
+          },
+          {
+            "name": "intra_saude",
+            "type": "any"
+          },
+          {
+            "name": "ue_cod",
+            "type": "any"
+          },
+          {
+            "name": "elemento_item_desc",
+            "type": "any"
+          },
+          {
+            "name": "data_registro_cota",
+            "type": "any"
+          },
+          {
+            "name": "operador_registro",
+            "type": "any"
+          },
+          {
+            "name": "operador_cancelamento",
+            "type": "any"
+          },
+          {
+            "name": "documento_aprovacao_cota",
+            "type": "any"
+          },
+          {
+            "name": "subfuncao_cod",
+            "type": "any"
+          },
+          {
+            "name": "subfuncao_desc",
+            "type": "any"
+          },
+          {
+            "name": "upg_cod",
+            "type": "any"
+          },
+          {
+            "name": "uo_fin_cod",
+            "type": "any"
+          },
+          {
+            "name": "uo_fin_nome",
+            "type": "any"
+          },
+          {
+            "name": "elemento_dea_cod",
+            "type": "any"
+          },
+          {
+            "name": "item_dea_cod",
+            "type": "any"
+          },
+          {
+            "name": "licitacao_modalidade",
+            "type": "any"
+          },
+          {
+            "name": "razao_social_credor",
+            "type": "any"
+          },
+          {
+            "name": "num_contrato_entrada",
+            "type": "any"
+          },
+          {
+            "name": "num_obra",
+            "type": "any"
+          },
+          {
+            "name": "num_empenho",
+            "type": "any"
+          },
+          {
+            "name": "mes_regularizacao",
+            "type": "any"
+          },
+          {
+            "name": "mes_registro",
+            "type": "any"
+          },
+          {
+            "name": "receita_cod",
+            "type": "any"
+          },
+          {
+            "name": "receita_desc",
+            "type": "any"
+          },
+          {
+            "name": "receita_cod_formatado",
+            "type": "any"
+          },
+          {
+            "name": "ibs",
+            "type": "any"
+          },
+          {
+            "name": "ibs_acessorias",
+            "type": "any"
+          },
+          {
+            "name": "ibs_principal",
+            "type": "any"
+          },
+          {
+            "name": "icms",
+            "type": "any"
+          },
+          {
+            "name": "icms_acessorias",
+            "type": "any"
+          },
+          {
+            "name": "icms_principal",
+            "type": "any"
+          },
+          {
+            "name": "ipva",
+            "type": "any"
+          },
+          {
+            "name": "ipva_acessorias",
+            "type": "any"
+          },
+          {
+            "name": "ipva_principal",
+            "type": "any"
+          },
+          {
+            "name": "irrf",
+            "type": "any"
+          },
+          {
+            "name": "irrf_acessorias",
+            "type": "any"
+          },
+          {
+            "name": "irrf_principal",
+            "type": "any"
+          },
+          {
+            "name": "itcd",
+            "type": "any"
+          },
+          {
+            "name": "itcd_acessorias",
+            "type": "any"
+          },
+          {
+            "name": "itcd_principal",
+            "type": "any"
+          },
+          {
+            "name": "impostos",
+            "type": "any"
+          },
+          {
+            "name": "ano_rp",
+            "type": "any"
+          },
+          {
+            "name": "ano_rp_folha",
+            "type": "any"
+          }
+        ]
+      }
+    }
+  ],
+  "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
+  "updated_at": "2026-12-03T21:41:01"
+}
